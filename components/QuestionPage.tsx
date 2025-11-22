@@ -81,4 +81,3 @@ export function QuestionPage({ initialQuestion }: QuestionPageProps) {
     </div>
   );
 }
-
